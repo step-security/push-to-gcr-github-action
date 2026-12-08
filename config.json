@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "docker",
+  "upstream": {
+    "repository": "RafikFarhad/push-to-gcr-github-action",
+    "synced_tag": "v5",
+    "synced_commit": "e6fd4fb5c4b92fb4cfe55900729ec9edfe9506ab",
+    "archived": false
+  }
+}
